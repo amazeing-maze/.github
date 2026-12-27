@@ -35,4 +35,3 @@ Each link opens the browser app with the maze and a solver ready. On **Solve**, 
 - **Install** the [desktop app and command line](https://github.com/amazeing-maze/amazeing#install).
 - **Report** [a bug](https://github.com/amazeing-maze/amazeing/issues/new?template=bug_report.yml), or [get help](https://github.com/amazeing-maze/.github/blob/HEAD/SUPPORT.md).
 - **Suggest** [an algorithm, shape or theme](https://github.com/amazeing-maze/amazeing/issues/new?template=new_algorithm.yml).
-- **Contribute** code or docs: start with the [guide](https://github.com/amazeing-maze/amazeing/blob/HEAD/CONTRIBUTING.md).
