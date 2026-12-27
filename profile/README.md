@@ -9,10 +9,8 @@
 
 [![Try it in your browser](https://img.shields.io/badge/Try_it-in_your_browser-4CC9F0.svg?style=for-the-badge)](https://amazeing-maze.github.io/amazeing/app/) [![YouTube channel](https://img.shields.io/badge/YouTube-channel-FF0000.svg?style=for-the-badge&logo=youtube)](https://www.youtube.com/@eendroroy)
 
-| Four guesses, one maze | BFS spreads out | DFS dives in |
-|:---:|:---:|:---:|
-| [![Four panels show A* on the same maze, two already at the goal and two still searching](https://img.youtube.com/vi/PFZzRdzuWtk/mqdefault.jpg)](https://www.youtube.com/watch?v=PFZzRdzuWtk) | [![BFS has searched a patch around the start of a square maze](https://img.youtube.com/vi/h8q5vi68fz0/mqdefault.jpg)](https://www.youtube.com/shorts/h8q5vi68fz0) | [![DFS has gone deep into the far side of the same maze](https://img.youtube.com/vi/9F8XRL7lnIU/mqdefault.jpg)](https://www.youtube.com/shorts/9F8XRL7lnIU) |
+<a href="https://www.youtube.com/watch?v=iyxUARc2T2g"><img src="video-dive.webp" width="32%" alt="One path, until stuck: a blue path winds through a square maze as it is built"></a> <a href="https://www.youtube.com/shorts/qkhz0csowXA"><img src="video-race.webp" width="32%" alt="Spread out or dive in? The searched cells of a square maze in purple, the route in yellow"></a> <a href="https://www.youtube.com/watch?v=fL93bHyf6-M"><img src="video-five.webp" width="32%" alt="Five starts at once: green passages grow from several places in one grid"></a>
 
-[Install](https://github.com/amazeing-maze/amazeing#install) · [More demos](https://github.com/amazeing-maze/.github/blob/HEAD/profile/demos.md) · [Get help](https://github.com/amazeing-maze/.github/blob/HEAD/SUPPORT.md)
+[![Install](https://img.shields.io/badge/Install-1B2A41.svg?style=flat)](https://github.com/amazeing-maze/amazeing#install) [![More demos](https://img.shields.io/badge/More_demos-1B2A41.svg?style=flat)](https://github.com/amazeing-maze/.github/blob/HEAD/profile/demos.md) [![Get help](https://img.shields.io/badge/Get_help-1B2A41.svg?style=flat)](https://github.com/amazeing-maze/.github/blob/HEAD/SUPPORT.md)
 
 </div>
